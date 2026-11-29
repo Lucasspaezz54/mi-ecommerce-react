@@ -13,10 +13,10 @@ function Navbar(){
                     </a>
                 </div>
                 <div className='navbar-links'>
-                    <a href="">Bugutu1</a>
-                    <a href="">Tengo miedo</a>
-                    <a href="">mrpopo</a>
-                    <a href="">Messi</a>
+                    <a href="">Mouses</a>
+                    <a href="">Auriculares</a>
+                    <a href="">Gabinetes</a>
+                    <a href="">Monitores</a>
                 </div>
                 
                 <Widget/>
